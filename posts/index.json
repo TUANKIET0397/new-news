@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Docker 29.10.1 vá lỗi `docker cp` ghi xuyên bind mount read-only, Next.js 16.5 lên RC",
+    "file": "2026-11-29.md",
+    "tags": [
+      "docker",
+      "nextjs",
+      "nodejs",
+      "security",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-11-28",
     "title": "NestJS 12.6.3 tạo 404 không kèm stack trace, pnpm 12.24 đọc tarball giống hệt npm",
     "file": "2026-11-28.md",
