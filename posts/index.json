@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "Hono 4.13.23 vá ba lỗi bỏ qua middleware và làm sập request, pnpm 12.25 siết dependency có tên không hợp lệ",
+    "file": "2026-11-30.md",
+    "tags": [
+      "hono",
+      "pnpm",
+      "docker",
+      "security",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-11-29",
     "title": "Docker 29.10.1 vá lỗi `docker cp` ghi xuyên bind mount read-only, Next.js 16.5 lên RC",
     "file": "2026-11-29.md",
