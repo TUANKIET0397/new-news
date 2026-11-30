@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "NukeViet CMS có chuỗi upload dẫn tới RCE và XSS qua SVG, Claude Code 2.1.333 cho `/code-review` đọc REVIEW.md",
+    "file": "2026-12-01.md",
+    "tags": [
+      "nukeviet",
+      "php",
+      "security",
+      "mcp",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-11-30",
     "title": "Hono 4.13.23 vá ba lỗi bỏ qua middleware và làm sập request, pnpm 12.25 siết dependency có tên không hợp lệ",
     "file": "2026-11-30.md",
