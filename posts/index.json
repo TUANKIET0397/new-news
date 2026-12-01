@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "Laravel 13.45 vá lỗi giả mạo IP qua TrustProxies wildcard, loạt advisory Symfony vào GitHub Advisory Database",
+    "file": "2026-12-02.md",
+    "tags": [
+      "laravel",
+      "symfony",
+      "nodejs",
+      "security",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-01",
     "title": "NukeViet CMS có chuỗi upload dẫn tới RCE và XSS qua SVG, Claude Code 2.1.333 cho `/code-review` đọc REVIEW.md",
     "file": "2026-12-01.md",
