@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "Next.js 16.5.0 lên stable, node-tar có thêm gần 20 advisory High cần nâng lên 8.x",
+    "file": "2026-12-03.md",
+    "tags": [
+      "nextjs",
+      "nodejs",
+      "npm",
+      "security",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-02",
     "title": "Laravel 13.45 vá lỗi giả mạo IP qua TrustProxies wildcard, loạt advisory Symfony vào GitHub Advisory Database",
     "file": "2026-12-02.md",
