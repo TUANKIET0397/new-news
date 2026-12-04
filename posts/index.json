@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Engine.IO vá lỗi làm cạn RAM qua polling, Vue I18n có ba advisory XSS và prototype pollution",
+    "file": "2026-12-05.md",
+    "tags": [
+      "socketio",
+      "vue",
+      "nodejs",
+      "security",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "title": "pnpm 12.26 khóa shell chạy lifecycle script, Laravel có advisory SQL injection qua JSON path trên PostgreSQL",
     "file": "2026-12-04.md",
