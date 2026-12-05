@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Redis vá lỗi treo TLS handshake khi vượt 1024 kết nối, node-tar thêm CVE bom giải nén qua zstd",
+    "file": "2026-12-06.md",
+    "tags": [
+      "redis",
+      "nodejs",
+      "fastapi",
+      "security",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-05",
     "title": "Engine.IO vá lỗi làm cạn RAM qua polling, Vue I18n có ba advisory XSS và prototype pollution",
     "file": "2026-12-05.md",
