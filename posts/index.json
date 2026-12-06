@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "Laravel có 22 advisory mới về validation, mass-assignment và signed URL, cross-spawn vá lỗi command injection trên Windows",
+    "file": "2026-12-07.md",
+    "tags": [
+      "laravel",
+      "nodejs",
+      "mongoose",
+      "security",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-06",
     "title": "Redis vá lỗi treo TLS handshake khi vượt 1024 kết nối, node-tar thêm CVE bom giải nén qua zstd",
     "file": "2026-12-06.md",
