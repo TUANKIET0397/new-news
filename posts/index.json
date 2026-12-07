@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Nuxt 3 có advisory sẽ không bao giờ được vá, PHP 8.2 hết hỗ trợ bảo mật sau 23 ngày",
+    "file": "2026-12-08.md",
+    "tags": [
+      "nuxt",
+      "php",
+      "govtech",
+      "security",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-07",
     "title": "Laravel có 22 advisory mới về validation, mass-assignment và signed URL, cross-spawn vá lỗi command injection trên Windows",
     "file": "2026-12-07.md",
