@@ -64,7 +64,12 @@
           i++;
         }
         const tag = ordered ? 'ol' : 'ul';
-        out.push('<' + tag + '>' + items.map(t => '<li>' + inline(t).replace(/\n/g, '<br>') + '</li>').join('') + '</' + tag + '>');
+        out.push('<' + tag + '>' + items.map(t => {
+          // Task item: "- [ ] text" renders as a checkable line (state handled in app.js)
+          const task = /^\[( |x|X)\]\s+/.exec(t);
+          if (task) return '<li class="task">' + inline(t.slice(task[0].length)).replace(/\n/g, '<br>') + '</li>';
+          return '<li>' + inline(t).replace(/\n/g, '<br>') + '</li>';
+        }).join('') + '</' + tag + '>');
         continue;
       }
       if (!line.trim()) { i++; continue; }

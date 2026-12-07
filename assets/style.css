@@ -67,3 +67,15 @@ body {
   .post { padding: 20px 18px; }
   .tag { display: none; }
 }
+
+/* Read tracking */
+.read-box { width: 16px; height: 16px; margin: 0 10px 0 0; vertical-align: -2px; accent-color: var(--accent); cursor: pointer; }
+.post .item { margin: 0; }
+.post .item.read, .post .item.read *, .post li.task.read { text-decoration: line-through; text-decoration-color: var(--muted); }
+.post .item.read, .post li.task.read { opacity: 0.5; }
+.post .item.read .read-box, .post li.task.read .read-box { opacity: 1; }
+.post li.task { list-style: none; margin-left: -1.2em; }
+.progress { font: 13px "IBM Plex Mono", monospace; color: var(--muted); margin: 6px 0 18px; }
+.progress.all { color: var(--accent); }
+.list a .r { display: block; font: 11px "IBM Plex Mono", monospace; color: var(--muted); }
+.list a .r.all { color: var(--accent); }
