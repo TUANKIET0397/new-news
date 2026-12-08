@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Node.js 22 có bản vá bảo mật mức High hôm nay, Redis 8.12.2 vá lỗi lệnh chạy dưới quyền user default sau khi bị thu hồi",
+    "file": "2026-12-09.md",
+    "tags": [
+      "nodejs",
+      "redis",
+      "laravel",
+      "govtech",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-08",
     "title": "Nuxt 3 có advisory sẽ không bao giờ được vá, PHP 8.2 hết hỗ trợ bảo mật sau 23 ngày",
     "file": "2026-12-08.md",
