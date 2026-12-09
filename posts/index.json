@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Node.js 22.24.0 vá 4 lỗi High về HTTP/2 và TLS, hashids 5.1.0 có thể đổi ID đã sinh",
+    "file": "2026-12-10.md",
+    "tags": [
+      "nodejs",
+      "security",
+      "multi-tenant",
+      "mysql",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-09",
     "title": "Node.js 22 có bản vá bảo mật mức High hôm nay, Redis 8.12.2 vá lỗi lệnh chạy dưới quyền user default sau khi bị thu hồi",
     "file": "2026-12-09.md",
