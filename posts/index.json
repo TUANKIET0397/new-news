@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Axios dưới 1.21.0 có ba advisory High về proxy bị bỏ qua, PhpSpreadsheet có SSRF chưa có bản vá",
+    "file": "2026-12-12.md",
+    "tags": [
+      "security",
+      "nodejs",
+      "system-design",
+      "multi-tenant",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "Laravel 12.77.0 vá lỗi bộ lọc whereRelation bị mở rộng ra mọi bản ghi, Carbon có hai advisory DoS",
     "file": "2026-12-11.md",
