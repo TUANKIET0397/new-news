@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Hai advisory cross-tenant tuần này cho thấy tenant isolation hay vỡ ở endpoint phụ, PHP 8.2 còn 18 ngày hỗ trợ bảo mật",
+    "file": "2026-12-13.md",
+    "tags": [
+      "multi-tenant",
+      "security",
+      "system-design",
+      "linux",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-12",
     "title": "Axios dưới 1.21.0 có ba advisory High về proxy bị bỏ qua, PhpSpreadsheet có SSRF chưa có bản vá",
     "file": "2026-12-12.md",
