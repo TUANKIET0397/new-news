@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Rate limiter nhiều tầng cho ngày cao điểm, Luật AI có hạn tuân thủ 01/3/2027 cho hệ thống rủi ro cao đang chạy",
+    "file": "2026-12-14.md",
+    "tags": [
+      "system-design",
+      "govtech",
+      "linux",
+      "php",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "title": "Hai advisory cross-tenant tuần này cho thấy tenant isolation hay vỡ ở endpoint phụ, PHP 8.2 còn 18 ngày hỗ trợ bảo mật",
     "file": "2026-12-13.md",
