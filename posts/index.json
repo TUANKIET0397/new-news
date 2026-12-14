@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "Phân quyền nhiều cấp theo quan hệ kiểu Zanzibar, Claude Code 2.1.347 siết luật cho phép lệnh Bash",
+    "file": "2026-12-15.md",
+    "tags": [
+      "system-design",
+      "authorization",
+      "caddy",
+      "govtech",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-14",
     "title": "Rate limiter nhiều tầng cho ngày cao điểm, Luật AI có hạn tuân thủ 01/3/2027 cho hệ thống rủi ro cao đang chạy",
     "file": "2026-12-14.md",
