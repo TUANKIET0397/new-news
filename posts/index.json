@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "Next.js vá 8 advisory cùng lúc, và lost update khi hai cán bộ cùng sửa một hồ sơ",
+    "file": "2026-12-16.md",
+    "tags": [
+      "security",
+      "concurrency",
+      "system-design",
+      "linux",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "title": "Phân quyền nhiều cấp theo quan hệ kiểu Zanzibar, Claude Code 2.1.347 siết luật cho phép lệnh Bash",
     "file": "2026-12-15.md",
