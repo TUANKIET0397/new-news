@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "Symfony vá hàng chục CVE nằm ngay dưới Laravel, và audit log chống sửa bằng hash chain",
+    "file": "2026-12-17.md",
+    "tags": [
+      "security",
+      "audit-log",
+      "backup",
+      "system-design",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-16",
     "title": "Next.js vá 8 advisory cùng lúc, và lost update khi hai cán bộ cùng sửa một hồ sơ",
     "file": "2026-12-16.md",
