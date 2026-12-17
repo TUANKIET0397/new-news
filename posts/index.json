@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Guzzle để header Proxy của client chọn proxy trên Octane và RoadRunner, và phân trang không chậm dần theo năm tháng",
+    "file": "2026-12-18.md",
+    "tags": [
+      "security",
+      "pagination",
+      "docker",
+      "system-design",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-17",
     "title": "Symfony vá hàng chục CVE nằm ngay dưới Laravel, và audit log chống sửa bằng hash chain",
     "file": "2026-12-17.md",
