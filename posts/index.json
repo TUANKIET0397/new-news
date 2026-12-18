@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "PHP 8.2.37 vá 15 lỗ hổng trong bản bảo mật cuối năm của nhánh 8.2, và retry trong queue sao cho không tự làm sập mình",
+    "file": "2026-12-19.md",
+    "tags": [
+      "security",
+      "php",
+      "queue",
+      "ssh",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-18",
     "title": "Guzzle để header Proxy của client chọn proxy trên Octane và RoadRunner, và phân trang không chậm dần theo năm tháng",
     "file": "2026-12-18.md",
