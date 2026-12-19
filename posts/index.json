@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "Deadlock trong InnoDB là tín hiệu thiết kế chứ không phải bug của MySQL, PHP 8.2 còn 11 ngày",
+    "file": "2026-12-20.md",
+    "tags": [
+      "mysql",
+      "concurrency",
+      "php",
+      "linux",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-19",
     "title": "PHP 8.2.37 vá 15 lỗ hổng trong bản bảo mật cuối năm của nhánh 8.2, và retry trong queue sao cho không tự làm sập mình",
     "file": "2026-12-19.md",
