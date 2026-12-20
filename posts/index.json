@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Lock có TTL không tự bảo vệ được dữ liệu, cần fencing token; DOMPurify 3.5.2 vá lỗi lách `SAFE_FOR_TEMPLATES`",
+    "file": "2026-12-21.md",
+    "tags": [
+      "php",
+      "security",
+      "concurrency",
+      "monitoring",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-20",
     "title": "Deadlock trong InnoDB là tín hiệu thiết kế chứ không phải bug của MySQL, PHP 8.2 còn 11 ngày",
     "file": "2026-12-20.md",
