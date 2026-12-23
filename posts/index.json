@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "File Excel hơn 1 KB làm cạn bộ nhớ PHP, và vì sao vừa lưu xong mà đọc lại vẫn thấy dữ liệu cũ",
+    "file": "2026-12-24.md",
+    "tags": [
+      "security",
+      "php",
+      "replication",
+      "linux",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-23",
     "title": "Laravel 12.78.0 vá lỗi upload lọt validation, và một dòng log đủ để trả lời \"vì sao request này chậm\"",
     "file": "2026-12-23.md",
