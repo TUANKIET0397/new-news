@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "Đổi mã \"001\" thành \"01\" mà activity log không ghi gì, và vì sao đủ index rồi query vẫn chậm",
+    "file": "2026-12-25.md",
+    "tags": [
+      "laravel",
+      "audit-log",
+      "mysql",
+      "indexing",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-24",
     "title": "File Excel hơn 1 KB làm cạn bộ nhớ PHP, và vì sao vừa lưu xong mà đọc lại vẫn thấy dữ liệu cũ",
     "file": "2026-12-24.md",
