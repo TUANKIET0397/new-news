@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "Adminer có lỗ hổng chạy code ngay từ trang đăng nhập, và vì sao màn hình realtime sai số mà không báo lỗi",
+    "file": "2026-12-26.md",
+    "tags": [
+      "security",
+      "realtime",
+      "postgresql",
+      "system-design",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-25",
     "title": "Đổi mã \"001\" thành \"01\" mà activity log không ghi gì, và vì sao đủ index rồi query vẫn chậm",
     "file": "2026-12-25.md",
