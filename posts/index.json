@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Carbon vá lỗi chạy hàm tùy ý khi unserialize, và vì sao xóa cache đúng lúc vẫn để lại dữ liệu cũ",
+    "file": "2026-12-27.md",
+    "tags": [
+      "security",
+      "laravel",
+      "redis",
+      "caching",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-26",
     "title": "Adminer có lỗ hổng chạy code ngay từ trang đăng nhập, và vì sao màn hình realtime sai số mà không báo lỗi",
     "file": "2026-12-26.md",
