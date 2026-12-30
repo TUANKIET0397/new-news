@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "mPDF vá lỗi chạy code qua chữ người dùng gõ, và những thứ sẽ hỏng lúc 0 giờ đêm nay",
+    "file": "2026-12-31.md",
+    "tags": [
+      "security",
+      "laravel",
+      "mysql",
+      "concurrency",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "title": "Tắt container mà job bị cắt giữa chừng, và vì sao worker bận 90% là đã quá muộn",
     "file": "2026-12-30.md",
