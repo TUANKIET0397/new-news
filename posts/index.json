@@ -1,5 +1,18 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "`ws` phải lên 8.23.4 mới đủ, và con số trên dashboard lệch dần mà không ai báo lỗi",
+    "file": "2027-01-01.md",
+    "tags": [
+      "security",
+      "mysql",
+      "system-design",
+      "linux",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "title": "mPDF vá lỗi chạy code qua chữ người dùng gõ, và những thứ sẽ hỏng lúc 0 giờ đêm nay",
     "file": "2026-12-31.md",
