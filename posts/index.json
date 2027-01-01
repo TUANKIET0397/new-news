@@ -1,5 +1,18 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "Soft delete không phải là xóa, và một hạn 6 tháng về cấp độ an toàn vừa khép lại",
+    "file": "2027-01-02.md",
+    "tags": [
+      "laravel",
+      "mysql",
+      "system-design",
+      "linux",
+      "ai",
+      "prompting"
+    ]
+  },
+  {
     "date": "2027-01-01",
     "title": "`ws` phải lên 8.23.4 mới đủ, và con số trên dashboard lệch dần mà không ai báo lỗi",
     "file": "2027-01-01.md",
